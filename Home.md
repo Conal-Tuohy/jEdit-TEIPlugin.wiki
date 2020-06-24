@@ -22,7 +22,7 @@ The latest version of the oXygen package is embedded in the TEI plugin, and we h
 
 The templates allow the user to instantly create boilerplate files corresponding to the most common customisations of the TEI schema (see fig. 1 & 2 below).
 
-![Fig. 1](teicat.huma-num.fr/images/fig1.jpg)
+![Fig. 1](https://teicat.huma-num.fr/images/fig1.jpg)
 Fig. 1: New TEI file - menu
 
 ![Fig. 2](http://teicat.huma-num.fr/images/fig2.jpg)

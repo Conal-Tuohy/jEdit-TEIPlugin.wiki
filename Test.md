@@ -1,1 +1,1 @@
-![](../blob/master/image/fig1.jpg)
+![](../master/image/fig1.jpg)

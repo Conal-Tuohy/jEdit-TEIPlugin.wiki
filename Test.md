@@ -1,1 +1,0 @@
-[[https://github.com/Conal-Tuohy/jEdit-TEIPlugin/blob/master/image/fig1.jpg]]

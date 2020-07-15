@@ -22,17 +22,17 @@ The latest version of the oXygen package is embedded in the TEI plugin, and we h
 
 The templates allow the user to instantly create boilerplate files corresponding to the most common customisations of the TEI schema (see fig. 1 & 2 below).
 
-![Fig. 1](http://teicat.huma-num.fr/images/fig1.jpg)
+![Fig. 1](https://github.com/Conal-Tuohy/jEdit-TEIPlugin/blob/master/image/fig1.jpg)
 Fig. 1: New TEI file - menu
 
-![Fig. 2](http://teicat.huma-num.fr/images/fig2.jpg)
+![Fig. 2](https://github.com/Conal-Tuohy/jEdit-TEIPlugin/blob/master/image/fig2.jpg)
 Fig. 2: New TEI file - TEI Lite boilerplate
 
 ## Schema validation - XML Processing instructions
 
 Thanks to the bundled TEI schemas, a TEI file can be validated against its TEI schema (fig. 3). The validation is made against the local versions of the RelaxNG schemas, which means the plugin can be used to work when there is no network connection - a situation which may occur during workshops with students.
 
-![Fig. 3](http://teicat.huma-num.fr/images/fig3.jpg)
+![Fig. 3](https://github.com/Conal-Tuohy/jEdit-TEIPlugin/blob/master/image/fig3.jpg)
 Fig. 3: Validation - the <toto> tag is not allowed in TEI!
 
 A new and important development of our project is that our upgraded version of the jEdit XML plugin is now able to parse and validate an XML file according to the XML processing instructions embedded in the file. 
@@ -41,11 +41,11 @@ A new and important development of our project is that our upgraded version of t
 
 Another advantage of the bundled schemas in the TEI-aware suggestion of allowed tags as soon as the user types an opening pointy bracket (see fig. 4 below)
 
-![Fig. 4](http://teicat.huma-num.fr/images/fig4.jpg)
+![Fig. 4](https://github.com/Conal-Tuohy/jEdit-TEIPlugin/blob/master/image/fig4.jpg)
 Fig. 4: schema-aware suggestions in a TEI Lite file
 
 We added another feature, allowing the users to first select a passage of text, and wrap it in a TEI tag (fig. 5). Selecting a passage of text and clicking on “XML insert” in the TEI toolbar opens a dialog box, where the user can select a tag among those allowed at this particular place.
 
-![Fig. 5](http://teicat.huma-num.fr/images/fig5.jpg)
+![Fig. 5](https://github.com/Conal-Tuohy/jEdit-TEIPlugin/blob/master/image/fig5.jpg)
 Fig. 5: Wrapping the selected text in a TEI tag
 

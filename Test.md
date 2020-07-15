@@ -1,0 +1,1 @@
+![](documentation/images/fig1.jpg)
